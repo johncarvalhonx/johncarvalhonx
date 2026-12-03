@@ -70,7 +70,7 @@ Meu trabalho é sustentar e evoluir serviços que já rodam em produção: inves
 
 <img src="assets/sec-formacao.svg" width="100%" alt="06 · Formação" />
 
-**Bacharelado em Ciência da Computação** · UNIP, São Paulo · *concluído em 2025*
+**Bacharelado em Ciência da Computação** · UNIP, São Paulo · *concluído em novembro 2026*
 
 Certificações complementares:
 
